@@ -1,6 +1,6 @@
 # Manuals
 
-* [JavaDoc](https://github.com/sasfeld-thesis/question-generator/wiki/Manuals/question-generator.javadoc/index.html)
+* [JavaDoc](https://sasfeld-thesis.github.io/)
 
 ## German
 
