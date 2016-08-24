@@ -1,1 +1,5 @@
-Welcome to the question-generator wiki!
+# Manuals
+
+## German
+
+* [Installations- und Betriebshandbuch](https://raw.githubusercontent.com/wiki/sasfeld-thesis/question-generator/Manuals/de/Installations- und Betriebshandbuch.pdf)
